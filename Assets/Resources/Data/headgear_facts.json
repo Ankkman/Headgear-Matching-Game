@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "The Hornbill Warrior cap",
+    "fact": "This headgear uses rare feathers to symbolize achievements.",
+    "imagePath": "Images/hornbill_cap"
+  },
+  {
+    "id": 2,
+    "name": "Bison Horn Maria Tribe Cap",
+    "fact": "Worn by Chhattisgarh tribal groups.",
+    "imagePath": "Images/bison_horn"
+  },
+  {
+    "id": 3,
+    "name": "Dastar",
+    "fact": "An integral part of Sikh identity.",
+    "imagePath": "Images/dastar"
+  },
+  {
+    "id": 4,
+    "name": "Angami Tribe Cap",
+    "fact": "Worn by warriors to prove their valour.",
+    "imagePath": "Images/angami_tribe"
+  },
+  {
+    "id": 5,
+    "name": "Gonda",
+    "fact": "Traditional women’s cap in Ladakh.",
+    "imagePath": "Images/gonda_ladakh"
+  },
+  {
+    "id": 6,
+    "name": "Haryanvi Turban",
+    "fact": "Khindka – Traditional dress from Haryana.",
+    "imagePath": "Images/haryanvi_turban"
+  },
+  {
+    "id": 7,
+    "name": "Gujarati Turban",
+    "fact": "This traditional turban is known as Phento.",
+    "imagePath": "Images/gujarati_turban"
+  },
+  {
+    "id": 8,
+    "name": "Tepi",
+    "fact": "A floral headgear worn by a Himalayan tribe.",
+    "imagePath": "Images/tepi_brokpa"
+  },
+  {
+    "id": 9,
+    "name": "Naga Hat",
+    "fact": "This headgear made with feathers, tusks and claws.",
+    "imagePath": "Images/naga_hat"
+  },
+  {
+    "id": 10,
+    "name": "Mysore Peta",
+    "fact": "Linked to Wodeyar kings of Mysore.",
+    "imagePath": "Images/mysore_peta"
+  },
+  {
+    "id": 11,
+    "name": "Mithila Turban",
+    "fact": "Paag is worn by Maithil people in Bihar.",
+    "imagePath": "Images/mithila_turban"
+  },
+  {
+    "id": 12,
+    "name": "Himachali Cap",
+    "fact": "A colorful woolen cap from Kullu known as Topi.",
+    "imagePath": "Images/himachali_cap"
+  },
+  {
+    "id": 13,
+    "name": "Karakul Cap",
+    "fact": "A Kashmir cap comes with boat and elliptical shape.",
+    "imagePath": "Images/karakul_cap"
+  },
+  {
+    "id": 14,
+    "name": "Puneri Turban",
+    "fact": "Pagadi was considered a symbol of pride.",
+    "imagePath": "Images/puneri_turban"
+  },
+  {
+    "id": 15,
+    "name": "Rajasthani Turban",
+    "fact": "The size of Pagdi indicates a person’s social status.",
+    "imagePath": "Images/rajasthani_turban"
+  },
+  {
+    "id": 16,
+    "name": "Japi Cap",
+    "fact": "Conical hat from Assam.",
+    "imagePath": "Images/japi_cap"
+  }
+]
